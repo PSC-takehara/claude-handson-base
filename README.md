@@ -22,7 +22,7 @@ Next.js（App Router + TypeScript + Tailwind CSS）の環境構築や不要な�
 ### 1. リポジトリのクローンと移動
 
 ```bash
-git clone https://github.com/yakitama5/claude-handson-base.git
+git clone https://github.com/PSC-takehara/claude-handson-base.git
 cd claude-handson-base
 ```
 
